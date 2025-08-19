@@ -1,0 +1,94 @@
+/* index.css */
+
+/* Body and general layout */
+body {
+  font-family: "Arial", sans-serif;
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+h2 {
+  font-size: 1.3rem;
+  margin-bottom: 2rem;
+  color: #555;
+}
+
+/* Button container */
+.btn-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Lines of buttons */
+.line-one,
+.line-two {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+/* Buttons */
+.btn {
+  height: 150px;
+  width: 150px;
+  border-radius: 50%; /* circular buttons */
+  border: 5px solid #333;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #fff;
+  transition: transform 0.1s ease, filter 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Hover and active effects */
+.btn:hover {
+  filter: brightness(1.2);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
+
+/* Button colors */
+.red {
+  background-color: #d95980;
+}
+.yellow {
+  background-color: #f9b945;
+  color: #333;
+}
+.green {
+  background-color: #63aac0;
+}
+.purple {
+  background-color: #819ff9;
+}
+
+/* Flash effects */
+.flash {
+  filter: brightness(1.8);
+  transition: filter 0.2s ease;
+}
+
+.userflash {
+  filter: brightness(1.5);
+  transition: filter 0.2s ease;
+}
